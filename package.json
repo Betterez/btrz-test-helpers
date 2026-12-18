@@ -1,6 +1,6 @@
 {
   "name": "btrz-test-helpers",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "description": "Some cool helpers to improve testing in betterez",
   "main": "index.js",
   "scripts": {
